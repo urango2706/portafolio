@@ -1,0 +1,284 @@
+/* 1. Variables compartidas por todo el sitio */
+:root {
+    --color-primario: #6f4e37;
+    --color-acento: #f4c078;
+    --color-texto: #2b2b2b;
+    --color-fondo: #f6efe6;
+    --color-superficie: #fff;
+    --color-borde: #d8c8b8;
+    --fuente-titulos: 'Montserrat', sans-serif;
+    --fuente-texto: 'Open Sans', sans-serif;
+    --espacio-pequeno: 0.5rem;
+    --espacio-base: 1rem;
+    --espacio-medio: 1.5rem;
+    --espacio-grande: 2rem;
+    --radio: 0.5rem;
+}
+
+/* 2. Base mobile-first: una columna. rem usa el tamaño de letra raíz. */
+*, *::before, *::after { box-sizing: border-box; }
+body {
+    margin: 0;
+    font-family: var(--fuente-texto);
+    color: var(--color-texto);
+    background-color: var(--color-fondo);
+    line-height: 1.6;
+    overflow-wrap: break-word;
+}
+h1, h2, h3 { 
+    line-height: 1.25;
+    margin: 0 0 var(--espacio-base);
+    font-family: var(--fuente-titulos);
+    font-weight: 700;
+}
+h1 {
+     font-size: 2rem;
+     }
+h2 { 
+    font-size: 1.5rem; 
+}
+h3 { 
+    font-size: 1.125rem; 
+}
+p, ul, ol, dl { 
+    margin: 0 0 var(--espacio-base);
+}
+ul, ol { 
+    padding-left: var(--espacio-medio); 
+}
+li + li {
+    margin-top: var(--espacio-pequeno); 
+}
+a { 
+    color: var(--color-primario); text-underline-offset: 0.2rem; 
+}
+a:hover { 
+    text-decoration-thickness: 0.15rem; 
+}
+a:focus-visible { 
+    outline: 0.2rem solid currentColor;
+    outline-offset: 0.25rem; 
+}
+
+/* 3. Encabezado y navegación */
+header, body > nav, footer {
+    padding: var(--espacio-base);
+    color: var(--color-superficie);
+    background-color: var(--color-primario);
+}
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--espacio-base) var(--espacio-medio);
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+nav li + li { 
+    margin-top: 0; 
+}
+nav a, header a, footer a { 
+    color: var(--color-superficie); 
+}
+nav a:hover, nav a:focus-visible { 
+    color: var(--color-acento); 
+}
+header {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espacio-base);
+    text-align: center;
+    justify-content: space-between;
+    align-items: center;
+}
+header h1 {
+    margin-bottom: 0;
+}
+
+/* 4. Contenido y tarjetas */
+main {
+    max-width: 60rem;
+    margin: 0 auto;
+    padding: var(--espacio-grande) var(--espacio-base);
+}
+section, .tarjeta {
+    min-width: 0;
+    padding: var(--espacio-base);
+    margin-bottom: var(--espacio-medio);
+    border-radius: var(--radio);
+    background-color: var(--color-superficie);
+}
+article { margin-bottom: var(--espacio-medio); }
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin-bottom: var(--espacio-medio);
+    border-radius: var(--radio);
+}
+
+.flota {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+    gap: var(--espacio-medio);
+}
+
+.bicicleta {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    margin: 0;
+    padding: var(--espacio-base);
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio);
+    background-color: var(--color-fondo);
+}
+.bicicleta img {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+}
+.bicicleta-reservar {
+    margin-top: auto;
+    align-self: flex-start;
+    padding: var(--espacio-pequeno) var(--espacio-base);
+    border-radius: var(--radio);
+    color: var(--color-superficie);
+    background-color: var(--color-primario);
+    font-weight: bold;
+    text-decoration: none;
+}
+.bicicleta-reservar:hover {
+    color: var(--color-texto);
+    background-color: var(--color-acento);
+}
+
+/* Layout móvil: los bloques se apilan en una columna. */
+.portada {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--espacio-grande);
+    align-items: center;
+}
+.portada img { width: 100%; margin: 0; }
+.rutas {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--espacio-medio);
+}
+.ruta { margin: 0; }
+.ruta img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.reservas-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--espacio-medio);
+    align-items: start;
+}
+.contacto {
+    padding: var(--espacio-base);
+    border-radius: var(--radio);
+    background: var(--color-superficie);
+    overflow-wrap: anywhere;
+}
+.fila-campos {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--espacio-base);
+}
+fieldset {
+    min-width: 0;
+    margin: 0 0 var(--espacio-base);
+    padding: var(--espacio-base);
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio);
+}
+legend { font-weight: bold; }
+label { display: block; }
+input, select, textarea, button { font: inherit; }
+input:not([type="radio"]):not([type="checkbox"]), select, textarea {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    margin-bottom: var(--espacio-base);
+    padding: var(--espacio-pequeno);
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio);
+}
+textarea { resize: vertical; }
+input[type="radio"] + label, input[type="checkbox"] + label { display: inline; }
+button {
+    padding: var(--espacio-pequeno) var(--espacio-base);
+    border: 0;
+    border-radius: var(--radio);
+    color: var(--color-superficie);
+    background: var(--color-primario);
+    cursor: pointer;
+}
+
+/* 5. Tablas móviles: todas las columnas caben, sin ocultar información. */
+table {
+    width: 100%;
+    max-width: 100%;
+    table-layout: fixed;
+    font-size: 0.8125rem;
+    line-height: 1.4;
+    border-collapse: collapse;
+    margin-bottom: var(--espacio-medio);
+    background-color: var(--color-superficie);
+}
+caption { 
+    text-align: left; 
+    font-weight: bold; 
+    padding: var(--espacio-base); 
+}
+th, td { 
+    padding: 0.375rem 0.25rem;
+    overflow-wrap: anywhere;
+    vertical-align: top;
+    border: 0.0625rem solid var(--color-borde);
+    text-align: left; 
+}
+thead { 
+    color: var(--color-superficie); 
+    background-color: var(--color-primario); 
+}
+dt { 
+    font-weight: bold; 
+}
+dd { 
+    margin: 0 0 var(--espacio-base); 
+}
+footer { 
+    margin-top: var(--espacio-grande);
+    display: flex;
+    flex-direction: column;
+    gap: var(--espacio-medio);
+    justify-content: space-between;
+    align-items: flex-start;
+    
+}
+
+/* Tablet: ampliar solo lo que ya dispone de espacio suficiente. */
+@media (min-width: 768px) {
+    header, footer {
+        flex-direction: row;
+        text-align: left;
+        padding: var(--espacio-medio) var(--espacio-grande);
+    }
+    nav ul { justify-content: flex-start; }
+    footer > div { flex: 1; min-width: 0; }
+    section, .tarjeta, .contacto { padding: var(--espacio-medio); }
+    .portada, .fila-campos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .rutas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    table { font-size: 1rem; }
+    th, td { padding: var(--espacio-pequeno); }
+}
+
+/* Escritorio: tres rutas y formulario/contacto en proporción 2:1. */
+@media (min-width: 1200px) {
+    .rutas { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .reservas-layout { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+}

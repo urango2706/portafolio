@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Catálogo, servicios y actividades de la Biblioteca BiblioTech.">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"><!--librería de botones-->
+    <link rel="stylesheet" href="./css/index.css">
+    <title>BiblioWeb | catálogo biblioteca</title>
+</head>
+
+<body>
+    <header class="header">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand brand" href="./index.html">
+                    <img src="./img/bibliotech_fondo_transparente.webp" alt="logo bibliotech">
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navegacion-principal">
+                    <span class="navbar-toggler-icon"></span><!--ICONITO DE NAVBAR-->
+                </button>
+
+                <div class="collapse navbar-collapse" id="navegacion-principal">
+                    <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+                        <li class="nav-item">
+                            <a href="#inicio" class="btn btn-sm">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="./pages/catalgo.html" class="btn btn-sm">Catálogo de libros</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#horarios" class="btn btn-sm">Servicios y horarios</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#ubicacion" class="btn btn-sm">Ubicación</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="./pages/admin.html" class="btn btn-sm">Admin</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="container seccion-ppal" id="inicio">
+            <div id="carousel" data-bs-ride="carousel" class="carousel slide carousel-fade">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Primera imagen"></button>
+                    <button type="button" data-bs-target="#carousel" data-bs-slide-to="1" aria-label="imagen 2"></button>
+                    <button type="button" data-bs-target="#carousel" data-bs-slide-to="2"></button>
+                    <button type="button" data-bs-target="#carousel" data-bs-slide-to="3"></button>
+                    
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="./img/carrusel-i1.jpeg" alt="club de lectura" class="d-block w-100">
+                        <div class="hero-contenido">
+                            <span class="minititulo">Comunidad activa</span>
+                            <h2>Únete a nuestro club de lectura</h2>
+                            <p>Tertulias, análisis de clásicos y encuentros abiertos para compartir lecturas.</p>
+                            <a href="#servicios" class="btn primary-button">Conocer las actividades</a>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="./img/carrusel-i2.jpeg" alt="Sala de lectura rodeada de estanterías" class="d-block w-100">
+                        <div class="hero-contenido">
+                            <span class="minititulo">Biblioteca para la comunidad</span>
+                            <h2>Leer, aprender y compartir</h2>
+                            <p>Un espacio acogedor con recursos y servicios para toda la comunidad.</p>
+                            <a href="#horarios" class="btn primary-button">Consultar horarios</a>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="./img/carrusel-i3.jpeg" alt="Libros y una taza en una mesa de lectura" class="d-block w-100">
+                        <div class="hero-contenido">
+                            <span class="minititulo">Narrativa y ficción</span>
+                            <h2>Grandes historias para soñar en voz alta.</h2>
+                            <p>Nuevas adquisiciones literarias de autores nacionales e internacionales</p>
+                            <a href="#recomendaciones" class="btn primary-button">Ver colección de ficción</a>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="./img/carrusel-i4.jpeg" alt="Libros abiertos en una mesa de estudio" class="d-block w-100">
+                        <div class="hero-contenido">
+                            <span class="minititulo">Un espacio para descubrir</span>
+                            <h2>Encuentra tu próxima lectura.</h2>
+                            <p>Explora el catálogo y descubre libros para todas las edades.</p>
+                            <a href="#recomendaciones" class="btn primary-button">Explorar las recomendaciones</a>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#carousel" data-bs-slide="prev">
+                    <span class="carrusel-prev-icon" aria-hidden="true"></span>
+                    <span class="escondido">Prev</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carousel" data-bs-slide="next">
+                    <!--los data-bs-target es lo que apunta a un parámetro u otro, por ejemplo, wn este caso estamos en la sección que genera el carrusel, al principio de la sección está el parámetro data-bs-RIDE con el atributo de carousel, los data-bs-target hacen como un href cuando se le pone el # y lo refieren al ride que funciona como un id de lo que se está haciendo, idk jekj-->
+                    <span class="carrusel-next-icon" aria-hidden="true"></span>
+                    <span class="escondido">Sig.</span>
+                </button>
+            </div>
+
+            <form action="./pages/catalgo.html" role="search" class="busqueda">
+                <label for="catalogo" class="escondido">Buscar en catálogo</label>
+                <input type="search" id="catalogo" placeholder="Encuentra libros por título, autor o materia">
+                <button type="submit" class="btn primary-button">Buscar</button>
+            </form>
+
+            <div class="descubrir">
+                <a href="#recomendaciones"><span><small>Destacado</small>Mundos infinitos</span></a>
+                <a href="#recomendaciones"><span><small>Novedad</small>Ficción actual</span></a>
+                <a href="#recomendaciones"><span><small>Archivo</small>Ciencia y saber</span></a>
+                <a href="#servicios"><span><small>Talleres</small>Club de lectura</span></a>
+            </div>           
+        </section>
+
+        <section class="container info" id="horarios">
+            <article class="info-card">
+                <div class="card-atencion-superior">
+                    <span class="titulito">Atención al público</span>
+                    <span class="info-estatus">Abierto hoy hasta las 20:00</span>
+                    <!--Añadir estas dos líneas como span permite que en el espacio de card-atencion (el header de la tarjeta) se vean ambos en una línea, por eso mismo es que se usa span en vez de un div, por ejemplo, u otra etiqueta semántica uwu.-->
+                </div>
+                <h2>Horarios y disponibilidad semanal</h2>
+                <p>Consulta los horarios de atención y nuestros servicios de préstamo.</p>
+                <ul>
+                    <li>
+                        <span>
+                            <strong>Lunes a Viernes</strong>
+                            <small>Jornada completa y salas</small>
+                        </span>
+                        <strong>08:00 - 20:00</strong>
+                    </li>
+                    <li>
+                        <span>
+                            <strong>Sábados</strong>
+                            <small>Préstamos y actividades familiares</small>
+                        </span>
+                        <strong>09:00 - 18:00</strong>
+                    </li>
+                    <li>
+                        <span>
+                            <strong>Domingos y festivos</strong>
+                            <small>Lectura y hemeroteca</small>
+                        </span>
+                        <strong>10:00 - 14:00</strong>
+                    </li>
+                </ul>
+                <div class="card-atencion-inferior">
+                    <a href="#">Ver calendario completo</a>
+                </div>
+            </article>
+
+            <article class="info-card card-d-ubicacion" id="ubicacion">
+                <span class="titulito">Nuestra ubicación.</span>
+                <h2>Visítanos en el Centro Histórico</h2>
+                <p>Situada en el emblemático Caserón de las Letras, a pasos del tranvía municipal y con parqueadero público gratuito para bibliotecarios.</p>
+                <div class="contenedor-mapa">
+                    <span>Paseo Cultural 14 - Plaza Mayor</span>
+                </div>
+                <div class="contacto">
+                    <a href="tel:+573001230000"><span class="icono-contacto">☎</span><span><small>Teléfono institucional</small>+57 300 123 00 00</span></a>
+                    <a href="mailto:info@bibliotech.org"><span class="icono-contacto-mail">✉</span><span><small>Correo electróncio</small>info@bibliotech.org</span></a>
+                </div>
+            </article> 
+        </section>
+
+        <section class="mitad-contenido" id="servicios">
+            <div class="container seccion-servicios">
+                <span class="titulito">Lo que ofrecemos a la comunidad</span>
+                <h2>Servicios pensados para leer, crear y aprender</h2>
+                <p>Accede a todos nuestros recursos con tu carné municipal o solicita pases de lectura e investigación sin costo.</p>
+                <div class="tarjetas-servicios">
+                    <article class="card-servicio">
+                        <span><i class="bi bi-bicycle"></i></span>
+                        <span class="titulito-servicios tag-verde">Préstamos activos</span>
+                        <h3>Préstamos a domicilio</h3>
+                        <p>Hasta 3 libros durante 15 días con posibilidad de renovación online sin necesidad de desplazarse.</p>
+                        <a href="#">Consulta la normativa y plazos de devolución.</a>
+                        <!--AÑADIR UN MODAL CON NORMATIVA SIMULADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA-->
+                    </article>
+                    <article class="card-servicio">
+                        <span><i class="bi bi-person-video3"></i></span>
+                        <span class="titulito-servicios tag-amarillo">Zona silenciosa</span>
+                        <h3>Salas de estudio y co-working</h3>
+                        <p>Espacios silenciosos con wifi de alta velocidad, enchufes individuales en cada puesto y cabinas acústicas para llamadas breves.</p>
+                        <a href="#">Reservar un puesto.</a>
+                        <!--AÑADIR UN MODAL CON NORMATIVA SIMULADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA-->
+                    </article>
+                    <article class="card-servicio">
+                        <span><i class="bi bi-person-video3"></i></span>
+                        <span class="titulito-servicios tag-rosadito">Esparcimiento y dinamización</span>
+                        <h3>Club de lectura y talleres</h3>
+                        <p>Encuentros semanales para todas las edades, clubes de debate, talleres de escritura creativa y cuenta cuentos infantiles.</p>
+                        <a href="#">Agenda de actividades</a>
+                        <!--AÑADIR UN MODAL CON NORMATIVA SIMULADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA-->
+                    </article>      
+                    <article class="card-servicio">
+                        <span><i class="bi bi-person-video3"></i></span>
+                        <span class="titulito-servicios tag-nice">Acceso libre</span>
+                        <h3>Hemeroteca y digitales</h3>
+                        <p>Periódicos diarios locales y nacionales, revistas científicas, préstamos de e-readers y computadores de consulta multimedia gratuita.</p>
+                        <a href="#">Recusos disponibles</a>
+                        <!--AÑADIR UN MODAL CON NORMATIVA SIMULADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA-->
+                    </article>              
+                </div>
+            </div>
+        </section>
+
+        <section class="container recomendaciones" id="recomendaciones">
+            <span class="titulito">Selección del equipo de bibliotecarios</span>
+            <div>
+                <h2>Recomendaciones destacadas de la semana</h2>
+                <p>Lecturas escogidas con esmero por nuestro personal técnico para despertar nuevas reflexiones en tu mesa de noche</p>
+            </div>
+            <a href="./pages/catalgo.html" class="link">Ver el catálogo</a>
+        </section>
+
+        <section class="container prestamos">
+            <span class="titulito">trámite sencilo y gratuito</span>
+            <h2>¿Cómo funciona el préstamo de libros?</h2>
+            <p>Ten tu próxmia lectura en manos, en cuestión de tres sencillos pasos!</p>
+            <div class="pasos">
+                <article>
+                    <span class="numero-paso">1</span>
+                    <h3>Elige en el catálogo</h3>
+                    <p>Explora en línea nuestro fondo bibliográfico, consulta la disponibilidad en tiempo real y revisa sinopsis o críticas.</p><small>+25.000 títulos</small>
+                </article>
+                <article>
+                    <span class="numero-paso">2</span>
+                    <h3>Completa la solicitud</h3>
+                    <p>Haz clic en "Reservar" o solicita tu ejemplar directamente en el mostrador si nos visitas en persona.</p><small>Reserva inmediata</small>
+                </article>
+                <article>
+                    <span class="numero-paso">3</span>
+                    <h3>Retira con tu DNI</h3>
+                    <p>Acércate al mostrador principal con tu documento de identidad o carné digital de lector para llevarte los libros a casa!</p><small>15 días renovables.</small>
+                </article>
+            </div>
+            <a href="#" class="btn primary-button"><i class="bi bi-person-vcard"></i>Solicitar carné gratuito</a>
+        </section>
+    </main>
+
+    <!--ARREGLAR ESTE FOOTER PARA QUE QUEDE LINDOOOOOOOOOOOOO-->
+    <footer class="site-footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <h2 class="footer-brand"><img src="./img/bibliotech_fondo_transparente.webp" alt=""> BiblioTech</h2>
+                    <p>Biblioteca Municipal y Comunitaria. Un refugio de conocimiento, lectura compartida y dinamización cultural para toda la ciudadanía.</p>
+                    <!--Incluir un iconito de check y luego la letra a continuación-->
+                    <p class="network-note">; Red Municipal de Bibliotecas y Archivos</p>
+                </div>
+                <div>
+                    <h3>Horarios de Atención</h3>
+                    <!--Iconito de reloj-->
+                    <p class="footer-label">; Lunes a Sábado</p>
+                    <p>08:00 - 20:00 hrs</p>
+                    <!--iconito de reloj dasi-->
+                    <p class="footer-label">; Domingos</p>
+                    <p>10:00 - 14:00 hrs</p>
+                </div>
+                <div>
+                    <h3>Enlaces Rápidos</h3>
+                    <a href="#inicio">Inicio</a>
+                    <a href="./pages/catalgo.html">Catálogo de libros</a>
+                    <a href="#horarios">Normativa de préstamos</a>
+                    <a href="./pages/admin.html">Portal de Administración</a>
+                </div>
+                <div>
+                    <h3>Ubicación</h3>
+                    <!--iconito de ubicación-->
+                    <p>; Paseo Cultural 14, Plaza Mayor</p>
+                    <!--iconito de teléfono-->
+                    <a href="tel:+573001230000">; +57 300 123 00 00</a>
+                    <!--iconito de mail-->
+                    <a href="mailto:info@bibliotech.org">; info@bibliotech.org</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <!--Iconito de copyright seguido del siguiente texto-->
+                <p>© 2025 BiblioTech Biblioteca Municipal. Todos los derechos reservados.</p>
+                <div><a href="#">Políticas de Privacidad</a><a href="#">Términos de Servicio</a></div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script> <!--Según la guía que seguí, este script sirve para que el menú móvil y el carrusel funcionen normalmente-->
+</body>
+
+</html>

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inicio · WiriSpeak</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="container py-4 py-md-5">
+  <header>
+    <h1><a href="index.html">WiriSpeak</a></h1>
+</header>
+  <main class="bg-white rounded-4 p-4 p-md-5">
+    <h2>¿Qué quieres practicar hoy?</h2>
+    <p>Prueba una pregunta sobre cómo hablar de tus proyectos en inglés.</p>
+    <form class="row g-2 my-3" action="cargando.html">
+      <label class="col-12 fw-semibold" for="pregunta">Tu pregunta</label>
+      <div class="col-sm"><input class="form-control form-control-lg" id="pregunta" type="text" size="30" list="ideas" required
+             placeholder="Escribe o elige una pregunta" aria-describedby="demo">
+      <datalist id="ideas">
+        <option value="¿Cuándo uso el presente perfecto?"></option>
+        <option value="¿Cómo digo que ya terminé mi proyecto?"></option>
+      </datalist></div>
+      <div class="col-sm-auto d-grid"><button class="btn btn-primary btn-lg" type="submit">Enviar →</button></div>
+    </form>
+    <p id="demo">Esta maqueta muestra un ejemplo fijo sobre el presente perfecto al enviar cualquier pregunta.</p>
+    <a href="cargando.html">Probar directamente con «¿Cuándo uso el presente perfecto?»</a>
+  </main>
+  <footer class="row row-cols-2 gx-3 mx-0">
+    <details class="col">
+      <summary>Hablar con un coach de inglés de RIWI</summary>
+      <p>Abre la mensajería de Moodle y busca a tu coach de inglés. Comparte la frase y explica qué parte te genera dudas.</p>
+      <a href="https://moodle.riwi.io/">Abrir Moodle de RIWI</a>
+    </details>
+    <details class="col">
+      <summary>Límites de uso</summary>
+      <p>Esta maqueta simula un asistente de IA con un ejemplo fijo sobre el presente perfecto. No genera respuestas personalizadas, califica exámenes ni certifica tu nivel de inglés.</p>
+      <p>La IA puede equivocarse. Verifica la fuente o consulta a tu coach.</p>
+    </details>
+  </footer>
+</body>
+</html>

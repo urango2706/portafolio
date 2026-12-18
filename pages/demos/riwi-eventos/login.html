@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar sesión | RIWI Eventos</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="js/sesion.js" defer></script>
+</head>
+<body data-pagina="login">
+    <header><p>RIWI Eventos</p></header>
+    <main>
+        <h1>Iniciar sesión</h1>
+        <p>Ingresa tu usuario y contraseña para acceder a la plataforma.</p>
+        <form id="formulario-login" method="post">
+            <p>
+                <label for="usuario">Usuario</label>
+                <input type="text" id="usuario" name="usuario" autocomplete="username" required>
+            </p>
+            <p>
+                <label for="contrasena">Contraseña</label>
+                <input type="password" id="contrasena" name="contrasena" autocomplete="current-password" required>
+            </p>
+            <p id="mensaje" role="alert"></p>
+            <button id="iniciar-sesion" type="submit" disabled>Iniciar sesión</button>
+        </form>
+        <noscript><p>Activa JavaScript para iniciar sesión.</p></noscript>
+    </main>
+    <footer><p>RIWI · Proyecto académico</p></footer>
+</body>
+</html>

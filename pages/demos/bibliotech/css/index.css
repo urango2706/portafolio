@@ -1,0 +1,365 @@
+@import url(./base.css);
+
+*{
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--fondo-general);
+    color: var(--texto-parrafos);
+    font-family: var(--fuente-titulos), var(--fuente-texto);
+    font-size: 14px;
+}
+
+h1,h2,h3 {
+    color:var(--texto-titulos);
+    font-family: var(--fuente-titulos);
+    font-weight: 500;
+}
+
+p {
+    color: var(--texto-parrafos);
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    color: var(--color-primario);
+    font-family: var(--fuente-titulos);
+    font-size: 1rem;
+}
+
+.brand:hover {
+    color: var(--color-neutro);
+}
+
+.brand img {
+    display: block;
+    width: 70px;
+    height: 60px;
+    object-fit: cover;    
+}
+
+.seccion-ppal {
+    padding-top:1.25rem;
+    padding-bottom: 1.5rem;
+}
+
+.btn.btn-sm:hover { /*--------------ESTILO COMÚN-------------*/
+    background-color: var(--boton-principal);
+    border-radius: 90px;
+    color: var(--boton-principal-texto);
+}
+
+/*#carousel .hero-contenido {
+    border-radius: 0.8rem;
+    box-shadow: 0 0.5rem 1.2rem var(--color-neutro);
+    overflow: hidden;
+}*/
+
+#carousel {
+    border-radius: 0.8rem;
+    overflow:hidden;
+}
+
+#carousel .carousel-item{
+    position: relative;
+}
+
+#carousel .carousel-item img {
+    display: block;
+    width: 100%;
+    height: 420px;
+    object-fit: cover; /*este atributo mantiene las proporciones de cada imagen y recorta lo que no quepa */
+}
+
+#carousel .carousel-item::after{ /*--Este estilo otorga un efecto visual al final de cada carrusel item*/
+    content:"";
+    position: absolute; /*Si tuviera posición relativa no se vería el degradado */
+    z-index:1;
+    inset:0; /*este atributo hace el elemento ocupe todo el área que lo contiene*/
+    background: linear-gradient(
+        90deg,
+        color-mix(in srgb, var(--color-secundario)80%, transparent) 0%,
+        color-mix(in srgb, var(--color-secundario)50%, transparent) 43%,
+        transparent 100%
+    );
+}
+
+#carousel .hero-contenido {
+    position:absolute;
+    z-index:2;
+    top:50%;
+    left:6%;
+    width: min(80%, 32rem);
+    transform: translateY(-50%);
+    color: var(--texto-titulos);
+}
+
+#carousel .hero-contenido .minititulo {
+    font-weight: 700px;
+    background-color: var(--color-secundario);
+    text-transform: uppercase;
+    font-size: 0.6rem;
+    border-radius: 1.5rem;
+    position:relative;
+    z-index:2;
+    top:5px;
+    width: min(30%, 50rem);
+    padding-top: 0.2rem;
+    padding-bottom: 0.2rem;
+    text-align: center;
+    transform: translateY(-100%);
+    color: var(--texto-titulos);
+}
+
+#carousel .hero-contenido h2{
+    font-weight: 200px;
+    position:relative;
+    z-index:2;
+    top: 20px;
+    width: min(80%, 32rem);
+    transform: translateY(-25%);
+    color: var(--texto-titulos);
+    margin-bottom: min(5%, 15rem);
+}
+
+#carousel .hero-contenido p {
+    font-weight: 200px;
+    position:relative;
+    z-index:2;
+    top: 20px;
+    width: min(80%, 32rem);
+    transform: translateY(-50%);
+    color: var(--color-neutro);
+}
+
+#carousel .hero-contenido .btn.primary-button {
+    font-weight: 777px;
+    position:relative;
+    z-index:2;
+    top: 20px;
+    left: 10%;
+    /*width: min(80%, 32rem);*/
+    width: auto;
+    transform: translateY(-80%);
+    transform: translateX(-20%);
+    color: var(--color-neutro);
+}
+
+#carousel .hero-contenido .btn.primary-button:hover {
+    font-weight: 888px;
+    position:relative;
+    z-index:2;
+    top: 20px;
+    left: 10%;
+    width: auto;
+    transform: translateY(-80%);
+    transform: translateX(-20%);
+    color: var(--color-secundario);
+    background: linear-gradient(90deg, var(--boton-oscuro));
+    border-radius: 999px;
+}
+
+.carousel-control-prev, .carousel-control-next {
+    width: 5%;
+}
+.minititulo {
+    display: inline-block;
+    color: var(--boton-principal-texto);
+    background-color: var(--);
+}
+
+.busqueda {
+    position: relative; /*Este atributo permite que se efectúe el z-index 3, si no se pone el position relative, aunque se ponga el z-index aún se va a ver por detrás del carrusel*/
+    z-index: 3;
+    width: 75%;
+    box-shadow: 0 0.35rem 0.9rem var(--indicador-activo);
+    margin: -1rem auto 0;
+    padding: 0.5rem;
+    border: none;
+    border-radius: 999px;
+    display: flex;
+    justify-content: center; /*Si no se invoca el display flex antes de esta instrucción, no funciona D: */
+}
+
+.busqueda input {
+    border: none;
+    border-radius: 999px;
+    padding: 0.5rem;
+    color: var(--color-neutro);
+    font-size: 0.8rem;
+    width: min(500px, 85%);
+}
+
+.busqueda button {
+    background-color: var(--boton-oscuro);
+    border-radius: 999px;
+    color: var(--color-secundario);
+    width: min(100px, 20%);
+}
+
+.busqueda button:hover {
+    background-color: var(--boton-principal-texto);
+    border-radius: 999px;
+    color: var(--boton-principal);
+    width: 25%;
+}
+
+.descubrir {
+    margin: 2rem auto;
+    display:grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    width: min(800px, 95%);
+    border-radius: 99px;
+    background: linear-gradient(var(--fondo-etiquetas), var(--fondo-general));
+    padding: 0.5rem 0.2rem;
+}
+
+.descubrir article{
+    width: 100%;
+    text-align: center;
+}
+.descubrir article h3 {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.3rem 0.65rem;
+    color: var(--color-neutro);
+    font-size: medium;
+    color: var(--boton-principal);
+    justify-content: center;
+    margin-inline: auto;
+}
+
+.descubrir article h3:hover {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.3rem 0.65rem;
+    color: var(--color-neutro);
+    font-size: small;
+    color: var(--boton-principal-texto);
+    background-color: var(--boton-principal);
+    width: 100px;
+    border-radius: 999px;
+    transition: 1s;
+}
+
+.descubrir article a {
+    display:block;
+    text-decoration: none;
+}
+
+.descubrir article a:hover h3 {
+    width: 100px;
+    justify-content: center;
+}
+
+.descubrir article p {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.3rem 0.65rem;
+    color: var(--color-neutro);
+    font-size: 0.5rem;
+    color: var(--boton-principal);
+    margin-top: -0.5rem;
+    justify-content: center;
+}
+
+.info {
+    display:grid;
+    grid-template-columns: repeat(2, minmax(0,1fr));
+    gap: 1rem;
+    padding: 1rem 0.25rem;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+}
+
+/*SECCIÓN DE INFORMACIÓNNNNNNNNNNNNNN*/
+.info-card {
+    min-width: 0;
+    padding: 1rem;
+    box-shadow: 0 0 0.12rem 0.2rem var(--borde);/*VOY AQUIIIIII*/
+    border: none;
+    border-radius: 0.8rem;
+}
+
+/*SECCIÓN DE SERVICIOOOOOOOOOOOOOOOSSSS*/
+
+.tarjetas-servicios {
+    display:grid;
+    grid-template-columns: repeat(4, minmax (0, 1fr));
+    gap: 0.85rem;
+    margin-top: 1.5rem;
+}
+
+.card-servicio {
+    display:flex;
+    min-height: 210px;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1rem;
+    border: 1px solid var(--borde);
+    border-radius: 0.6rem;
+    background: var(--fondo-tarjetas);
+}
+
+.card-servicio .iconos {
+    display: grid;
+    width: 2.1rem;
+    height: 2.1rem;
+    margin-bottom: 0.65rem;
+    place-items: center;
+    border-radius: 0.45rem;
+    color: var(--color-primario);
+    font-size: 1rem;
+}
+
+.bi.bi-bicycle, .titulito-servicios.tag-verde {
+    padding: 0.4rem 0.65rem;
+    border-radius: 0.5rem;
+    background: var(--fondo-avisos);
+    color: var(--color-neutro);
+}
+
+.bi.bi-person-video3, .titulito-servicios.tag-amarillo {
+    padding: 0.4rem 0.65rem;
+    border-radius: 0.5rem;
+    background: var(--fondo-etiquetas);
+    color: var(--color-neutro);
+}
+
+.bi.bi-person-raised-hand, .titulito-servicios.tag-rosadito {
+    padding: 0.4rem 0.65rem;
+    border-radius: 0.5rem;
+    background: var(--fondo-panel-lateral);
+    color: var(--color-neutro);
+}
+
+.bi.bi-person-arms-up, .titulito-servicios.tag-nice {
+    padding: 0.4rem 0.65rem;
+    border-radius: 0.5rem;
+    background: var(--fondo-avisos);
+    color: var(--color-neutro);
+}
+
+.titulito-servicios {
+    font-size: smaller;
+    font-weight: bold;
+}
+
+.card-servicio h3 {
+    margin: 0.5rem 0 0.5rem; /*EL ORDEN DE LOS VALORES ES: MARGEN ARRIBA, IZQUIERDA/DERECHA, FINALMENTE ABAJO*/
+    font-size: 1rem;
+    line-height: 1.1;
+}
+
+.card-servicio p {
+    margin-bottom: 0.8rem;
+    font-size: 0.6rem;
+    line-height: 1.5;
+    color: var(--texto-placeholder);
+}

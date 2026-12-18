@@ -1,0 +1,36 @@
+:root {
+  /* Fuentes */
+  --fuente-titulos: 'Merriweather', serif;
+  --fuente-texto: 'Plus Jakarta Sans', sans-serif;
+
+  /* Colores base del sistema */
+  --color-primario: #6C6F4E;
+  --color-secundario: #D6CE93;
+  --color-terciario: #BB8588;
+  --color-neutro: #23261D;
+
+  /* Fondos */
+  --fondo-general: #F7F8E3;        /* antes #F6F5E4 */
+  --fondo-tarjetas: #FFFFFF;       /* antes #FCFBF3 */
+  --fondo-panel-lateral: #E8E9DB;  /* antes #E9E8D9 */
+  --fondo-inputs: #F3F5E6;         /* antes #EEEDE0 */
+  --fondo-etiquetas: #F3F5E6;      /* antes #ECEBDA */
+  --fondo-cajas-info: #EDEFE1;     /* nuevo: caja "Red Municipal Protegida" */
+  --fondo-avisos: #F8F4DC;         /* antes #F6F0D6 */
+
+  /* Textos */
+  --texto-titulos: #1C1D15;
+  --texto-parrafos: #46483C;
+  --texto-secundario: #6A6C5C;
+  --texto-placeholder: #8B8C7D;
+
+  /* Botones */
+  --boton-principal: #61643F;
+  --boton-principal-texto: #FFFFFF;
+  --boton-oscuro: #65602F;         /* antes #565B2B */
+  --boton-alerta: #8F5B5F;
+
+  /* Bordes y detalles */
+  --borde: #DCDBCB;
+  --indicador-activo: #5E6236;
+}

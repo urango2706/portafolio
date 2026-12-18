@@ -1,93 +1,106 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portafolio académico de Santiago Urango Vanegas y sus proyectos de desarrollo web.">
-    <title>Santiago Urango Vanegas | Portafolio</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portafolio | Santiago Urango Vanegas</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header id="inicio">
-        <h1>Santiago Urango Vanegas</h1>
-        <p>Desarrollador de software en formación</p>
-        <nav aria-label="Menú principal">
-            <a href="#inicio">Inicio</a>
-            <a href="#sobre-mi">Acerca de mí</a>
-            <a href="#experiencia">Experiencia</a>
-            <a href="#proyectos">Proyectos</a>
-        </nav>
-    </header>
-
-    <main>
-        <section id="sobre-mi">
-            <h2>Acerca de mí</h2>
-            <p><strong>Presentación ficticia para una actividad académica.</strong></p>
-            <p>
-                Soy Santiago Urango Vanegas, un desarrollador interesado en crear
-                páginas web accesibles y fáciles de usar. Tengo habilidades en HTML,
-                CSS, JavaScript y Python, y disfruto transformar ideas en soluciones
-                que ayuden a las personas. Mi enfoque combina el trabajo en equipo,
-                la organización y el aprendizaje constante para mejorar cada proyecto.
-            </p>
-        </section>
-
-        <section id="experiencia">
-            <h2>Experiencia simulada</h2>
-            <p>La siguiente experiencia es ficticia y forma parte de una actividad académica.</p>
-            <article>
-                <h3>Desarrollador web junior</h3>
-                <p><strong>Empresa:</strong> Soluciones Web Horizonte (empresa ficticia)</p>
-                <p><strong>Período:</strong> Enero de 2025 – diciembre de 2025</p>
-                <p>
-                    Desarrollé páginas informativas con HTML y CSS, organicé su
-                    contenido y adapté los diseños a celulares y computadores.
-                    Colaboré con el equipo en la revisión de enlaces, imágenes y
-                    mejoras de accesibilidad, registrando los cambios con Git y GitHub.
-                </p>
-            </article>
-        </section>
-
-        <section id="proyectos">
-            <h2>Mis proyectos</h2>
-            <p>Estos son dos proyectos reales que desarrollé durante mi formación en RIWI.</p>
-            <article>
-                <h3>Hoja de vida</h3>
-                <!-- Pendiente: guardar la captura real del proyecto en esta ruta. -->
-                <img src="imagenes/Screenshot 2026-10-26 114706.png"
-                     alt="Captura de mi hoja de vida con mi presentación, habilidades, estudios y horario académico">
-                <p>
-                    Desarrollé una página web para presentar mi información personal,
-                    habilidades, estudios y horario académico. Practiqué la estructura
-                    de HTML y el uso de imágenes, listas, tablas y enlaces para organizar
-                    el contenido.
-                </p>
-                <a class="boton" href="hoja-de-vida/hoja-de-vida."
-                   target="_blank" rel="noopener noreferrer">Ver en vivo</a>
-            </article>
-
-            <article>
-                <h3>Sección de Conferencistas</h3>
-                <!-- Pendiente: guardar la captura real del proyecto en esta ruta. -->
-                <img src="imagenes/Screenshot 2026-10-26 114717.png"
-                     alt="Captura de mi sección de conferencistas con cuatro tarjetas, fotografías y descripciones">
-                <p>
-                    Construí una sección web con tarjetas para presentar fotografías,
-                    nombres y descripciones de conferencistas. Practiqué la organización
-                    del contenido con HTML y la distribución de elementos con Flexbox,
-                    además de aplicar estilos a imágenes y enlaces.
-                </p>
-                <a class="boton" href="Conferencistas/index.html"
-                   target="_blank" rel="noopener noreferrer">Ver en vivo</a>
-            </article>
-        </section>
-    </main>
-
-    <footer>
-        <p>&copy; 2026 Santiago Urango Vanegas. Portafolio académico · RIWI.</p>
-        <a href="https://github.com/urango2706" target="_blank" rel="noopener noreferrer">Mi perfil de GitHub</a>
-        <a href="#inicio">Volver al inicio</a>
-    </footer>
+  <header id="inicio">
+    <nav>
+      <a href="#inicio"><strong>Santiago Urango Vanegas</strong></a>
+      <div class="enlaces">
+        <a href="#sobre-mi">Acerca de mí</a>
+        <details class="menu-proyectos">
+          <summary>Proyectos</summary>
+          <div class="opciones-proyectos">
+            <a href="pages/moodle.html">Moodle</a>
+            <a href="pages/tl.html">Team Leader</a>
+            <a href="pages/grupales.html">Grupales</a>
+          </div>
+        </details>
+        <a href="#estudios">Estudios</a>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section id="sobre-mi">
+      <div class="contenido">
+        <small>Medellín, Colombia</small>
+        <h1>Acerca de mí</h1>
+        <p>Soy Santiago Urango Vanegas. Estudio Ingeniería de Sistemas en la Universidad Católica Luis Amigó y me formo como desarrollador de software en RIWI.</p>
+        <p>Me gusta construir interfaces web y aprender en equipo. En mis últimos proyectos trabajé en catálogos de libros y películas.</p>
+        <a class="principal" href="#proyectos">Ver proyectos ↓</a>
+      </div>
+    </section>
+    <section id="proyectos">
+      <h2 id="mproyecto">Mis proyectos</h2>
+      <div class="botones">
+        <a href="pages/moodle.html">Moodle</a>
+        <a href="pages/tl.html">Team Leader</a>
+        <a href="pages/grupales.html">Grupales</a>
+      </div>
+      <div class="cartas">
+        <article>
+          <img src="imagenes/Screenshot 2026-10-26 114706.png" alt="Captura de Hoja de vida" class="cv">
+          <div class="detalle">
+            <small>HTML · Tablas</small>
+            <h3>Hoja de vida</h3>
+            <p>Organicé mi formación, habilidades y horario académico con listas y tablas en HTML.</p>
+            <div class="acciones-carta">
+              <span class="boton pendiente" aria-disabled="true" title="Enlace pendiente">Ver proyecto</span>
+              <a class="boton" href="https://github.com/urango2706/portafolio/tree/main/hoja-de-vida" target="_blank" rel="noopener">Ver repositorio</a>
+            </div>
+          </div>
+        </article>
+        <article>
+          <img src="imagenes/sala-cine.jpg" alt="" class="cine">
+          <div class="detalle">
+            <small>JavaScript · JSON Server</small>
+            <h3>Cine Vault</h3>
+            <p>Construí el panel de administración del catálogo de películas y trabajé en la barra lateral y las tarjetas.</p>
+            <div class="acciones-carta">
+              <span class="boton pendiente" aria-disabled="true" title="Enlace pendiente">Ver proyecto</span>
+              <a class="boton" href="https://github.com/C8-Nebula/Cine-Vault" target="_blank" rel="noopener">Ver repositorio</a>
+            </div>
+          </div>
+        </article>
+        <article>
+          <img src="imagenes/Screenshot 2026-10-26 114717.png" alt="Captura de Conferencistas" class="conf">
+          <div class="detalle">
+            <small>HTML · CSS</small>
+            <h3>Conferencistas</h3>
+            <p>Usé Flexbox para alinear los retratos, las descripciones y los enlaces de cuatro conferencistas.</p>
+            <div class="acciones-carta">
+              <span class="boton pendiente" aria-disabled="true" title="Enlace pendiente">Ver proyecto</span>
+              <a class="boton" href="https://github.com/urango2706/portafolio/tree/main/Conferencistas" target="_blank" rel="noopener">Ver repositorio</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer id="estudios">
+    <h2>Estudios</h2>
+    <div class="estudios">
+      <figure>
+        <img src="imagenes/images.png" alt="Idiomas EAFIT">
+        <figcaption>Idiomas</figcaption>
+      </figure>
+      <figure>
+        <img src="imagenes/images (1).png" alt="Universidad Católica Luis Amigó">
+        <figcaption>Ingeniería de Sistemas</figcaption>
+      </figure>
+      <figure>
+        <img src="imagenes/images.jpg" alt="RIWI">
+        <figcaption>Desarrollo de software</figcaption>
+      </figure>
+    </div>
+    <div class="pie">
+      <a href="https://github.com/urango2706">GitHub · @urango2706 ↗</a>
+      <a href="#inicio">Volver arriba ↑</a>
+    </div>
+  </footer>
 </body>
 </html>
-

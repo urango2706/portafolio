@@ -1,0 +1,28 @@
+/* index */
+.btn-primary{
+    background-color: #bb3e3e;    
+    border: black;
+}
+footer{
+    background-color: #bb3e3e;
+}
+/* script */
+body {
+    background-color: white;
+    color: black;
+}
+
+body.modo-oscuro {
+    background-color: #212121;
+    color: white;
+}
+
+.modo-oscuro .card {
+    background-color: #333333;
+    color: white;
+}
+
+.modo-oscuro .form-select {
+    background-color: #333333;
+    color: white;
+}

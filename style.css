@@ -1,0 +1,372 @@
+/* Estilos generales */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font: 17px/1.55 "Segoe UI", Arial, sans-serif;
+    background: #00112d;
+    color: white;
+}
+
+h1, h2, h3, figure {
+    margin: 0;
+}
+
+h1, h2 {
+    font-size: clamp(32px, 4vw, 52px);
+    line-height: 1.1;
+    letter-spacing: -.045em;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+:focus-visible {
+    outline: 3px solid #ff9d28;
+    outline-offset: 4px;
+}
+
+/* navbar */
+
+header {
+    background: #020913;
+}
+
+nav, .enlaces, .botones, .cartas, .pie {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav, .pie {
+    justify-content: space-between;
+    padding: 20px 7%;
+}
+
+nav strong {
+    font-size: 1.15rem;
+}
+
+nav a:hover, .pie a:hover {
+    color: #79defe;
+}
+
+/* Foto y presentación */
+
+#sobre-mi {
+    background: linear-gradient(transparent 80%, #00112d), url("imagenes/Santiago beside a deep navy lake.png") center / cover no-repeat;
+    min-height: 80vh;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 70px 7%;
+}
+
+.contenido {
+    width: 47%;
+    max-width: 560px;
+    font-size: clamp(17px, 1.45vw, 21px);
+}
+
+small {
+    font: bold 12px/1.5 Arial, sans-serif;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+}
+
+.contenido small {
+    color: #9ce6ff;
+}
+
+.contenido h1 {
+    font-size: clamp(46px, 5.6vw, 86px);
+    margin-top: 12px;
+}
+
+.principal, .botones a, button {
+    display: inline-block;
+    border: 0;
+    border-radius: 10px;
+    padding: 12px 23px;
+    background: #8be4ff;
+    color: #001b42;
+    font: bold 16px "Segoe UI", sans-serif;
+    cursor: pointer;
+}
+
+.principal {
+    margin-top: 10px;
+}
+
+/* Mis proyectos */
+
+#proyectos {
+    padding: 52px 5% 76px;
+    text-align: center;
+    background: linear-gradient(#00112d, #0a3378 68%, #1c50a2);
+}
+
+.volver {
+    display: inline-block;
+    margin-bottom: 22px;
+}
+
+.botones {
+    margin: 34px auto;
+    gap: 12px;
+}
+
+.botones a {
+    min-width: 145px;
+    background: white;
+    transition: transform .2s;
+}
+
+.botones a:hover, .botones [aria-current] {
+    background: #8be4ff;
+    transform: translateY(-4px);
+}
+
+/* Cartas de los proyectos */
+
+.cartas {
+    align-items: stretch;
+}
+
+article {
+    background: white;
+    color: #071e40;
+    width: min(100%, 350px);
+    border-radius: 16px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+article img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    object-position: top;
+}
+
+article .libros {
+    object-fit: contain;
+    padding: 18px;
+}
+
+article .cine {
+    object-position: center;
+}
+
+.detalle, .demo {
+    display: flex;
+    flex-direction: column;
+    padding: 24px;
+}
+
+.detalle {
+    flex: 1;
+}
+
+article small, .boton {
+    color: #1253ad;
+}
+
+article h3 {
+    font-size: 24px;
+    margin-top: 6px;
+}
+
+article p {
+    color: #384964;
+    margin: 10px 0 22px;
+}
+
+.boton {
+    margin-top: auto;
+    font-weight: bold;
+}
+
+/* Ejercicios de Team Leader */
+
+input, output {
+    display: block;
+    width: 100%;
+    margin: 8px 0;
+    padding: 8px;
+    font: inherit;
+    overflow-wrap: anywhere;
+}
+
+#numero {
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.verde {
+    color: #067042;
+}
+
+button:hover, .principal:hover {
+    background: #51d2ff;
+}
+
+/* Tres columnas iguales para los estudios */
+
+footer {
+    text-align: center;
+    padding-top: 54px;
+    background: white;
+    color: #071e40;
+}
+
+.estudios {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1080px;
+    margin: 30px auto 54px;
+    padding: 0 4%;
+}
+
+.estudios img {
+    width: 100%;
+    height: 165px;
+    object-fit: contain;
+    display: block;
+}
+
+.estudios figure:first-child img {
+    transform: scale(1.22);
+}
+
+figcaption {
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+.pie {
+    background: #020913;
+    color: white;
+    font-size: 15px;
+}
+
+/* Cambios para pantallas pequeñas */
+
+@media (max-width: 800px) {
+    nav, .pie {
+        justify-content: center;
+        gap: 12px;
+    }
+    .enlaces {
+        font-size: 15px;
+        gap: 16px;
+    }
+    #sobre-mi {
+        background: linear-gradient(transparent 30vw, #00112d 72vw), url("imagenes/Santiago beside a deep navy lake.png") left top / auto 73vw no-repeat;
+        padding: 59vw 7% 16px;
+        min-height: 0;
+    }
+    .contenido {
+        width: 100%;
+        max-width: none;
+    }
+    .botones a {
+        min-width: 0;
+        font-size: 14px;
+        padding: 11px 12px;
+    }
+    .botones {
+        gap: 6px;
+    }
+    .estudios {
+        gap: 8px;
+        font-size: 14px;
+    }
+    .estudios img {
+        height: 18vw;
+    }
+}
+
+@media (max-width: 540px) {
+    .estudios {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+    .estudios img {
+        height: 130px;
+    }
+}
+
+.estudios figure {
+    min-width: 0;
+    overflow: hidden;
+}
+
+/* Botones de cada carta */
+.acciones-carta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: auto;
+    padding-top: 8px;
+}
+
+.acciones-carta .boton {
+    margin: 0;
+    padding: 7px 10px;
+    border: 1px solid currentColor;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.acciones-carta .pendiente {
+    color: #55657b;
+    border-style: dashed;
+}
+
+/* Menú de proyectos */
+.menu-proyectos {
+    position: relative;
+}
+
+.menu-proyectos summary {
+    cursor: pointer;
+}
+
+.opciones-proyectos {
+    position: absolute;
+    z-index: 10;
+    top: calc(100% + 8px);
+    right: 0;
+    min-width: 150px;
+    padding: 6px;
+    border: 1px solid #384964;
+    border-radius: 10px;
+    background: #020913;
+}
+
+.opciones-proyectos a {
+    display: block;
+    padding: 8px 12px;
+    border-radius: 6px;
+    white-space: nowrap;
+}
+
+.opciones-proyectos a:hover,
+.opciones-proyectos a[aria-current="page"] {
+    background: #14305a;
+}

@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/catalogo.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <title>BiblioWeb | catálogo biblioteca</title>
+</head>
+<body>
+   <header class="header">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand brand" href="../index.html">
+                    <img src="../img/bibliotech_fondo_transparente.webp" alt="logo bibliotech">
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navegacion-principal">
+                    <span class="navbar-toggler-icon"></span><!--ICONITO DE NAVBAR-->
+                </button>
+
+                <div class="collapse navbar-collapse" id="navegacion-principal">
+                    <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+                        <li class="nav-item">
+                        <a href="../index.html" class="btn btn-sm">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="../pages/catalgo.html" class="btn btn-sm">Catálogo de libros</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="../index.html#horarios" class="btn btn-sm">Servicios y horarios</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="../index.html#ubicacion" class="btn btn-sm">Ubicación</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="./admin.html" class="btn btn-sm">Admin</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main id="">
+        <section class="container">
+            <div class="row">
+                <div class="col-md-8">
+                    <p style="margin-top: 2%;">Coleccion Municipal / Acervo General 2025</p>
+                    <h1>Catálogo de Libros y Colecciones</h1>
+                    <h2>Explora nuestro acervo bibliográfico. Haz clic en "Solicitar Préstamo" en cualquier ejemplar para reservar de forma presencial e inmediata.</h2>
+                </div>
+            </div>
+        <section class="container bg-white rounded-3 p-3 mt-4">
+            <div class="row g-3 align-items-center">
+                <div class="col-md-8">
+                    <div class="input-group">
+                        <span class="input-group-text bg-light border-0">🔍</span>
+                        <input type="text" class="form-control bg-light border-0"
+                            placeholder="Buscar por título, autor, ISBN o palabra clave...">
+                    </div>
+                </div>
+                <div class="col-md-2">
+                    <select class="form-select bg-light border-0">
+                        <option>Más populares</option>
+                        <option>Más recientes</option>
+                        <option>Título A-Z</option>
+                    </select>
+                </div>
+                <div class="col-md-2">
+                    <div class="form-check bg-light rounded p-2 ps-4">
+                        <input class="form-check-input" type="checkbox" id="disponibles">
+                        <label class="form-check-label" for="disponibles">
+                            Solo disponibles
+                        </label>
+                    </div>
+                </div>
+
+            </div>
+            <div class="d-flex flex-wrap gap-2 mt-3">
+                <button class="btn btn-dark">Todas las Categorías</button>
+                <button class="btn btn-light">Novela y Ficción</button>
+                <button class="btn btn-light">Ciencias y Tecnología</button>
+                <button class="btn btn-light">Historia y Ensayo</button>
+                <button class="btn btn-light">Filosofía</button>
+                <button class="btn btn-light">Infantil y Juvenil</button>
+            </div>
+        </section>
+        <section class="container">
+            <p style="padding-top: 3%;">Mostrando 8 obras catalogadas</p>
+            <div class="row g-3">
+                <div class="col-md-3">
+                    <div class="card h-100">
+                        <img src="../img/El infinito en un junco_ La invención de los libros en el mundo antiguo (Tapa blanda) · DEBOLSILLO · El Corte Inglés.jpg" class="card-img-top" alt="...">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title">● disponible en estantería (3 ejemplares)</h3>
+                                <h5 class="card-title">El infinito en un junco</h5>
+                                <p class="card-text">Irene Vallejo • 2019</p>
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <p>Cota: HIS-009.2-VAL</p>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <p>ISBN 9788417977832</p>
+                                    </div> 
+                                </div>                                  
+                                <a href="#modalPrestamo" class="btn btn-primary mt-auto" data-bs-toggle="modal" role="button">Solicitar Préstamos</a>
+                            </div>
+                    </div>       
+                </div>
+                <div class="col-md-3">
+                    <div class="card h-100">
+                        <img src="../img/cien-anos-de-soledad.jpg" class="card-img-top" alt="Portada de Cien años de soledad">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title">● 1 copia disponible en Sala 2</h3>
+                                <h5 class="card-title">Cien años de soledad</h5>
+                                <p class="card-text">Gabriel García Márquez • 1967</p>
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <p>Cota: LIT-863.64-GAR</p>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <p>ISBN 9780307474728</p>
+                                    </div> 
+                                </div>                                  
+                                <a href="#modalPrestamo" class="btn btn-primary mt-auto" data-bs-toggle="modal" role="button">Solicitar Préstamos</a>
+                            </div>
+                    </div>       
+                </div>
+                <div class="col-md-3">
+                    <div class="card h-100">
+                        <img src="../img/Cosmos - Carl Sagan _ PlanetadeLibros.jpg" class="card-img-top" alt="...">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title">● Disponible en estantería (4 ejemplares)</h3>
+                                <h5 class="card-title">Cosmos</h5>
+                                <p class="card-text">Carl Sagan • 1980</p>
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <p>Cota: AST-523.1-SAG</p>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <p>ISBN 9788408053478</p>
+                                    </div> 
+                                </div>                                  
+                                <a href="#modalPrestamo" class="btn btn-primary mt-auto" data-bs-toggle="modal" role="button">Solicitar Préstamos</a>
+                            </div>
+                    </div>       
+                </div>
+                <div class="col-md-3">
+                    <div class="card h-100">
+                        <img src="../img/Ficciones (edición de aniversario) - Borges, Jorge Luis.jpg" class="card-img-top" alt="...">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title">● Disponible en estantería (2 ejemplares)</h3>
+                                <h5 class="card-title">Ficciones</h5>
+                                <p class="card-text">Jorge Luis Borges • 1944</p>
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <p>Cota: LIT-863.62-BOR</p>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <p>ISBN 9788497592376</p>
+                                    </div> 
+                                </div>                                  
+                                <a href="#modalPrestamo" class="btn btn-primary mt-auto" data-bs-toggle="modal" role="button">Solicitar Préstamos</a>
+                            </div>
+                    </div>       
+                </div>
+            </div>
+            <div class="row" style="margin-top: 2%;">
+                <div class="col-md-3">
+                    <div class="card h-100">
+                        <img src="../img/91QH0SHtdOL._AC_UF1000,1000_QL80_.jpg" class="card-img-top" alt="Portada de Breve historia del tiempo">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title">disponible en estantería (2 ejemplares)</h3>
+                                <h5 class="card-title">Breve historia del tiempo</h5>
+                                <p class="card-text">Stephen Hawking • 1988</p>
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <p>Cota: FIS-530.1-HAW</p>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <p>ISBN 9788498927848</p>
+                                    </div> 
+                                </div>                                  
+                                <a href="#modalPrestamo" class="btn btn-primary mt-auto" data-bs-toggle="modal" role="button">Solicitar Préstamos</a>
+                            </div>
+                    </div>       
+                </div>
+                <div class="col-md-3">
+                    <div class="card h-100">
+                        <img src="../img/1984 (debolsillo).jpg" class="card-img-top">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title">● 1 copia disponible</h3>
+                                <h5 class="card-title">1984</h5>
+                                <p class="card-text">George Orwell • 1949</p>
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <p>Cota: LIT-823.91-ORW</p>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <p>ISBN 9788499890944</p>
+                                    </div> 
+                                </div>                                  
+                                <a href="#modalPrestamo" class="btn btn-primary mt-auto" data-bs-toggle="modal" role="button">Solicitar Préstamos</a>
+                            </div>
+                    </div>       
+                </div>
+                <div class="col-md-3">
+                    <div class="card h-100">
+                        <img src="../img/La Sombra del Viento - Carlos Ruiz Zafón _ PlanetadeLibros.jpg" class="card-img-top" alt="...">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title">disponible en estantería (5 ejemplares)</h3>
+                                <h5 class="card-title">La sombra del viento</h5>
+                                <p class="card-text">Carlos Ruiz Zafón • 2001</p>
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <p>Cota: LIT-863.64-RUI</p>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <p>ISBN 9788408043646</p>
+                                    </div> 
+                                </div>                                  
+                                <a href="#modalPrestamo" class="btn btn-primary mt-auto" data-bs-toggle="modal" role="button">Solicitar Préstamos</a>
+                            </div>
+                    </div>       
+                </div>
+                <div class="col-md-3">
+                    <div class="card h-100">
+                        <img src="../img/El nombre de la rosa (Tapa dura) · Lumen · El Corte Inglés.jpg" class="card-img-top" alt="...">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title">disponible en estantería (2 ejemplares)</h3>
+                                <h5 class="card-title">El nombre de la rosa</h5>
+                                <p class="card-text">Umberto Eco • 1980</p>
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <p>Cota: FIL-853.91-ECO</p>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <p>ISBN 9788426418142</p>
+                                    </div> 
+                                </div>                                  
+                                <a href="#modalPrestamo" class="btn btn-primary mt-auto" data-bs-toggle="modal" role="button">Solicitar Préstamos</a>
+                            </div>
+                    </div>       
+                </div>
+            </div>              
+        </section>
+        <section class="container bg-white rounded-3 p-3 mt-4">
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body ">
+                            <div class="row">
+                                <div class="col-md-2">
+                                    <i class="bi bi-person-vcard"></i>
+                                </div>
+                                <div class="col-md-10">
+                                    <h3>Préstamo Libre y Gratuito</h3>
+                                    <p>Cualquier ciudadano puede solicitar hasta 3 volúmenes simultáneos con solo exhibir identificación válida en recepción.</p>
+                                </div>
+                            
+                        </div>
+                    </div> 
+                </div>
+                                 
+                </div>          
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <div class="row">
+                                <div class="col-md-2">
+                                    <i class="bi bi-arrow-counterclockwise"></i>
+                                </div>
+                                <div class="col-md-10">
+                                    <h3>Renovaciones en Línea</h3>
+                                    <p>Si no hay reservas en lista de espera, puedes renovar tu período por 15 días adicionales contactando a la biblioteca.</p>
+                                </div>
+                        </div>
+                    </div>     
+
+                    </div>
+                             
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <div class="row">
+                                <div class="col-md-2">
+                                    <i class="bi bi-bookmark-heart-fill"></i>
+                                </div>
+                                <div class="col-md-10">
+                                    <h3>Cuidado del Acervo</h3>
+                                    <p>Fomentamos el trato delicado de cada página. Marcadores magnéticos e instrucciones de cuidado se entregan de cortesía.</p>
+                                </div>
+                            </div>
+                        </div>  
+                    </div>            
+                </div>  
+            </div>     
+
+        </section>            
+        </section>
+    </main>
+    <footer class="site-footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="row">     
+                        <div class="col-md-3">
+                            <h2 class="footer-brand"><img src="../img/bibliotech_fondo_transparente.webp" alt=""> BiblioTech</h2>
+                            <p>Biblioteca Municipal y Comunitaria. Un refugio de conocimiento, lectura compartida y dinamización cultural para toda la ciudadanía.</p>
+                            <!--Incluir un iconito de check y luego la letra a continuación-->
+                            <p class="network-note">; Red Municipal de Bibliotecas y Archivos</p>
+                         </div>
+                        <div class="col-md-3">
+                            <h3>Horarios de Atención</h3>
+                            <!--Iconito de reloj-->
+                            <p class="footer-label">; Lunes a Sábado</p>
+                            <p>08:00 - 20:00 hrs</p>
+                            <!--iconito de reloj dasi-->
+                            <p class="footer-label">; Domingos</p>
+                            <p>10:00 - 14:00 hrs</p>
+                        </div>
+                        <div class="col-md-3">
+                            <h3>Enlaces Rápidos</h3>
+                            <a href="#inicio">Inicio</a>
+                            <a href="./catalgo.html">Catálogo de libros</a>
+                            <a href="#horarios">Normativa de préstamos</a>
+                            <a href="./admin.html">Portal de Administración</a>
+                        </div>
+                        <div class="col-md-3">
+                            <h3>Ubicación</h3>
+                            <!--iconito de ubicación-->
+                            <p>; Paseo Cultural 14, Plaza Mayor</p>
+                            <!--iconito de teléfono-->
+                            <a href="tel:+573001230000">; +57 300 123 00 00</a>
+                            <!--iconito de mail-->
+                            <a href="mailto:info@bibliotech.org">; info@bibliotech.org</a>
+                        </div>                   
+                    </div>
+                    <div class="row">
+                        <div class="footer-bottom">
+                            <!--Iconito de copyright seguido del siguiente texto-->
+                            <p>© 2025 BiblioTech Biblioteca Municipal. Todos los derechos reservados.</p>
+                            <div><a href="#">Políticas de Privacidad</a><a href="#">Términos de Servicio</a></div>
+                        </div>   
+                    </div>
+            </div>
+        </div>
+        </div>
+    </footer>
+
+
+    <!-- Formulario que se abre desde las tarjetas de los libros -->
+    <div class="modal fade" id="modalPrestamo" tabindex="-1" aria-labelledby="tituloPrestamo" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="tituloPrestamo">Solicitud de préstamo</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <form id="formularioPrestamo">
+                    <div class="modal-body">
+                        <div class="mb-3">
+                            <label for="libroPrestamo" class="form-label">Libro seleccionado</label>
+                            <input type="text" class="form-control" id="libroPrestamo" name="libro" readonly>
+                        </div>
+                        <div class="mb-3">
+                            <label for="nombrePrestamo" class="form-label">Nombre completo</label>
+                            <input type="text" class="form-control" id="nombrePrestamo" name="nombre" autocomplete="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="correoPrestamo" class="form-label">Correo electrónico</label>
+                            <input type="email" class="form-control" id="correoPrestamo" name="correo" autocomplete="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="fechaPrestamo" class="form-label">Fecha de recogida</label>
+                            <input type="date" class="form-control" id="fechaPrestamo" name="fecha" required>
+                        </div>
+                        <p class="text-muted small">Completa los datos para solicitar el préstamo. Este formulario es una demostración y todavía no guarda solicitudes.</p>
+                        <p id="mensajePrestamo" class="alert alert-info d-none" role="status"></p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                        <button type="submit" class="btn btn-primary">Enviar solicitud</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const modalPrestamo = document.getElementById("modalPrestamo");
+        const formularioPrestamo = document.getElementById("formularioPrestamo");
+        const mensajePrestamo = document.getElementById("mensajePrestamo");
+
+        // Tomar el título de la tarjeta que se presionó.
+        modalPrestamo.addEventListener("show.bs.modal", function (evento) {
+            const boton = evento.relatedTarget;
+            const tarjeta = boton.closest(".card");
+            const titulo = tarjeta.querySelector("h5").textContent;
+
+            formularioPrestamo.reset();
+            document.getElementById("libroPrestamo").value = titulo;
+            mensajePrestamo.classList.add("d-none");
+        });
+
+        // Evitar que la página se recargue al probar el formulario.
+        formularioPrestamo.addEventListener("submit", function (evento) {
+            evento.preventDefault();
+            mensajePrestamo.textContent = "Datos completos. Esta es una demostración; la solicitud aún no se ha guardado ni enviado.";
+            mensajePrestamo.classList.remove("d-none");
+        });
+    </script>
+</body>
+</html>

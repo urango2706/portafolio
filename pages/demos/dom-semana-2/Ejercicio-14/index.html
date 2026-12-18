@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ejercicio 14 - Calculadora de presupuesto</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    
+  </head>
+  <body>
+    <main class="container py-4">
+      <div class="row">
+        <div class="col-md-8 col-lg-6">
+          <div class="card">
+            <div class="card-body">
+              <h1 class="h4">Calculadora de presupuesto</h1>ijriogjrij
+
+              <label class="form-label" for="presupuesto">Presupuesto inicial</label>
+              <input class="form-control mb-3" type="number" id="presupuesto" min="0" step="0.01" placeholder="Ejemplo: 100000">
+              <form id="formulario" novalidate>
+                <label class="form-label" for="nombre">Nombre del gasto</label>
+                <input class="form-control mb-3" type="text" id="nombre" placeholder="Transporte" required>
+                <label class="form-label" for="valor">Valor del gasto</label>
+                <input class="form-control mb-3" type="number" id="valor" min="0.01" step="0.01" required>
+                <button class="btn btn-primary" type="submit">Agregar gasto</button>
+              </form>
+              <p class="text-danger mt-3" id="mensaje" role="status"></p>
+              <ul class="list-group mb-3" id="lista"></ul>
+              <div aria-live="polite">
+                <p>Presupuesto inicial: <span id="inicial">—</span></p>
+                <p>Total gastado: <span id="gastado">0</span></p>
+                <p>Dinero restante: <span id="restante">—</span></p>
+                <p class="text-danger" id="aviso"></p>
+              </div>
+            </div>
+          </div>
+        </div>1
+      </div>
+    </main>
+    <script src="./14.js"></script>
+  </body>
+</html>
